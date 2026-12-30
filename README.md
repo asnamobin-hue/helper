@@ -1,4 +1,4 @@
-# PDF Study Assistant
+# HELPER - PDF Study Assistant
 
 A conversational, RAG-based PDF assistant that extracts information from uploaded documents and allows users to ask questions based on their content.
 
